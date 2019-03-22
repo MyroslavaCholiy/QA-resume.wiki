@@ -78,9 +78,9 @@
 			</dl>
 		
 			
-		<h3><b>My knowledge</b></h3>
+		<h3><b>My Knowledge</b></h3>
 			<ol>
-				<li><b>Sofftware knowledge:</b>
+				<li><b>Sofftware:</b>
 				
 				<p style="text-align:justify;">  
 				<strong>Microsoft Office, <em>Java Scrit</em>, Java, Brackets, PHP Storm, SQL, Phython, Silenium, Power point,  Excel, Word,QuickBooks Online from Intuit, 1C Accounting, ProTransport, Trans Book,
@@ -92,7 +92,7 @@
 				<i>Software testing involves execution of a software or system component to evaluate one or more properties of interest. Also it helps to identify errors, gaps or missing requirements in contrary to the actual requirements. Testing is important because software bugs could be expensive or even dangerous. Software bugs can potentially cause monetary and human loss.</i>
 				</p>
 				
-				<li><b>Accounting knowlage:</b> 
+				<li><b>Accounting:</b> 
 
 				<p style="text-align:justify;">
 				<strong>Financial Accounting, Managerial Accounting</strong>
@@ -101,12 +101,12 @@
 				
 				<p style="text-align:justify;"><i>Business accounting software helps manage  finances by tracking the income or expenses companies have received or spent. I looked for affordable, easy-to-use accounting programs designed for small businesses. I wanted them to be cloud-based and have mobile apps, so I can access data anytime, anyplace.</i></p></li>
 				
-		<h3>My Expiriens</h3><br>
+		<h3>My Experience</h3><br>
 		
 		<ul>
 			<li><a target="blank" href="https://opencorporates.com/companies/us_oh/3946254">Nahaul Inc.</a> - Accountant from 11/2019 up Today. Accounting Receivable and Payable. </li> 
 			<li><a target="blank" href="https://www.linkedin.com/company/ajt-consulting-limited">AGT Consult Inc</a>- Accountant Ffom 7/2017 to 11/2019. Accounting Receivable and Payable.</li>
-			<li><a target="blank" href="http://www.belmont-trading.com/">Belmont Trading</a> - <em>Quality Assurance Tester </em>from 10/2015 up to 7/2017 - testing different kind of celphones, classificaed on groops and models, waiping database</li>
+			<li><a target="blank" href="http://www.belmont-trading.com/">Belmont Trading</a> - <em>Quality Assurance Tester </em>from 10/2015 up to 7/2017 - testing different kind of cell phones, classification of groups and models, waiping database</li>
 			<li><a target="blank" href="http://fashionindustry.com.ua/address.html?cid=43">Joulie Collection</a>- Manager, from 2010 up to 6/2015. Active role in developing new collection, organization exhibitions, selling and buying needed parts, communication with clients and managing daily staff issues.</li>
 			
 			<li>
@@ -123,7 +123,7 @@
 		<b>ESL</b>
 			<li>
 			<a target="blank" href="#">Harper College</a> - 2016 Writing 3, Writing 4, Grammar 3,</li>
-			<li><a target="blank" href="#">CLC College</a> - ESL Classes were first step to  ability to communicate with Americans. </li>
+			<li><a target="blank" href="#">CLC College</a> - ESL Classes were first step to  ability to communicate with Americans</li>
 			<br>	
 			
 			<b>It Cources </b>
@@ -137,13 +137,13 @@
 	<footer>
 	<div class="container">
 						
-	<h4><b>My hobbies</b></h4>
-		<p><i><b>Traveling</b>- is my preferred kind of rest. It takes mine mind away from daily routine. New places, people, culture are kind of learning a new page of world's history.</i>
+	<h4><b>My Hobbies</b></h4>
+		<p><i><b>Traveling</b>- is my preferred kind of rest. It takes mine mind away from daily routine. Visiting a new places, meeting new people and culture are kind of learning world's history.</i>
 		<br>
-		<i><b>Reading and walking</b> are daily exercises that keep my mind and body helthy and vivial</i>.</p>
+		<i><b>Reading and walking</b> are daily exercises that keep my mind and body healthier and vivial</i>.</p>
 		
 	<h4>My view on work style</h4>
-		<p>To be a part of great team that always take chalenges and achieve targets  is honoroble thing for me. On new work position I am going to show my high level ability to work as a professional worker, as the same as relible team' worker. Also I am expecting to get a wonderful profesional experience and new knowlage.</p>
+		<p>To be a part of great team that always takes challenges and achieve targets is honorable thing for me. On new work position I am going to show my high level ability to work as a professional worker, as the same as reliable team's  worker. Also I am expecting to get new knowledge and a wonderful professional experience.</p>
 	
 	</div>
 	</footer>
