@@ -37,11 +37,11 @@
 	
 	<section>
 	<div class="conteiner">
-		<h3><b>My Skills</b></h3>
+		<h3><b>My skills</b></h3>
 			<strong><i>Communication.  Ability to Work Under Pressure.  Decision Making. Time Management.  Self-motivation.  Conflict Resolution.Leadership.  Adaptability.
 			</i></strong>
 			
-		<h3><b>Testing skillss</b></h3>	
+		<h3><b>Testing skills</b></h3>	
 			
 			<ul style="text-align:justify;" style="list-style-type:circle;">
 				<li>Strong knowledge of test automation and data analysis.</li>
@@ -62,39 +62,44 @@
 				
 				<li>Evaluated new software applications and met with developers to address any defects.</li>
 				
-				<li>eveloped test plans and test case documents.</li>
+				<li>Excellent ability to clearly define and execute testing procedures. </li>
 				
-				<li><Participated in regular QA meetings.Capable of creating and executing end-to-end test plans.</li>
+				<li>Excel at creating test plans and writing/running automated test scripts to pinpoint software defects, track bugs, close open defects and validate functionality.</li>
 				
-				<li>Test Plans, Cases & Processes Functional Requirements Scripting & Documentation,
-				Regression & Negative Testing UI & Compatibility Testing Data Interface & Migration Testing Performance/Load/Stress Testing Testing Automation
-				Defect/Bug Tracking Test Strategies & Coverages QA & QC Standards</li>
+				<li>Participated in regular QA meetings.Capable of creating and executing end-to-end test plans.</li>
 				
 				<li>Remarkable ability to set QA testing objectives </li> 
 				
 				<li>Ability to focus on and meet tight deadlines </li>
 				
-				<li>Excellent ability to clearly define and execute testing procedures. Excel at creating test plans and writing/running automated test scripts to pinpoint software defects, track bugs, close open defects and validate functionality. Serve as a value-adding member of QA teams.</li>
+				
 				
 			</ul>
 			</dl>
 		
 			
-		<h3><b>My Knowlage</b></h3>
+		<h3><b>My knowledge</b></h3>
 			<ol>
-				<li><b>Sofftware knowlage:</b>
-				<br>
-				<p style="text-align:justify;"> <i> 
-				Microsoft Office, <em>Java Scrit</em>, Java, Brackets, PHP Storm, SQL, Phython, Silenium, Power point,  Excel, Word,QuickBooks Online from Intuit, 1C Accounting, ProTransport, Trans Book, Cucumders</p></i>
+				<li><b>Sofftware knowledge:</b>
+				
+				<p style="text-align:justify;">  
+				<strong>Microsoft Office, <em>Java Scrit</em>, Java, Brackets, PHP Storm, SQL, Phython, Silenium, Power point,  Excel, Word,QuickBooks Online from Intuit, 1C Accounting, ProTransport, Trans Book,
+				</strong>
+				</p>
 				</li>
 					
 				<p style="text-align:justify;">
-				Software testing involves execution of a software or system component to evaluate one or more properties of interest. Software testing also helps to identify errors, gaps or missing requirements in contrary to the actual requirements. Testing is important because software bugs could be expensive or even dangerous. Software bugs can potentially cause monetary and human loss..
+				<i>Software testing involves execution of a software or system component to evaluate one or more properties of interest. Also it helps to identify errors, gaps or missing requirements in contrary to the actual requirements. Testing is important because software bugs could be expensive or even dangerous. Software bugs can potentially cause monetary and human loss.</i>
 				</p>
 				
-				<li><b>Accounting knowlage:</b></li><br>
-					<i>Financial Accounting, Managerial Accounting</i> 
-				<p style="text-align:justify;">Business accounting software helps manage  finances by tracking the income or expenses companies have received or spent. I looked for affordable, easy-to-use accounting programs designed for small businesses. I wanted them to be cloud-based and have mobile apps, so I can access data anytime, anyplace.</p>
+				<li><b>Accounting knowlage:</b> 
+
+				<p style="text-align:justify;">
+				<strong>Financial Accounting, Managerial Accounting</strong>
+				<br>
+				
+				
+				<p style="text-align:justify;"><i>Business accounting software helps manage  finances by tracking the income or expenses companies have received or spent. I looked for affordable, easy-to-use accounting programs designed for small businesses. I wanted them to be cloud-based and have mobile apps, so I can access data anytime, anyplace.</i></p></li>
 				
 		<h3>My Expiriens</h3><br>
 		
@@ -138,7 +143,7 @@
 		<i><b>Reading and walking</b> are daily exercises that keep my mind and body helthy and vivial</i>.</p>
 		
 	<h4>My view on work style</h4>
-		<p>To be a part of great team that always take chalenges and achieve targets  is honoroble thing for me. On new work position I am going to show my high ability to work as a professional worker, as the same as relible team' worker. Also I am expecting to get a wonderful profesional experience and new knowlage.</p>
+		<p>To be a part of great team that always take chalenges and achieve targets  is honoroble thing for me. On new work position I am going to show my high level ability to work as a professional worker, as the same as relible team' worker. Also I am expecting to get a wonderful profesional experience and new knowlage.</p>
 	
 	</div>
 	</footer>
